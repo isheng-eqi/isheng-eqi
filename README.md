@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="hero-yinyang-dark.png">
-    <img src="hero-yinyang.png" alt="Taiji inside an enso circle, flanked by 陰 and 陽, with a red seal reading 晟" />
+    <source media="(prefers-color-scheme: dark)" srcset="hero-yinyang-spin-dark.gif">
+    <img src="hero-yinyang-spin.gif" alt="Rotating taiji inside an enso circle, flanked by 陰 and 陽, with a red seal reading 晟" />
   </picture>
 </p>
 
