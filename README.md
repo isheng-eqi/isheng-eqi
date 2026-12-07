@@ -4,5 +4,3 @@
     <img src="hero-yinyang-spin-v3.gif" alt="Rotating taiji inside an enso circle, flanked by 陰 and 陽" />
   </picture>
 </p>
-
-<h1 align="center">i晟</h1>
