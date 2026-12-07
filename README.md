@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="taiji.png" width="200" alt="Taiji" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="hero-yinyang-dark.png">
+    <img src="hero-yinyang.png" alt="Taiji inside an enso circle, flanked by 陰 and 陽, with a red seal reading 晟" />
+  </picture>
 </p>
 
 <h1 align="center">i晟</h1>
@@ -9,13 +12,8 @@
 </p>
 
 <p align="center">
-  <strong>陰</strong> · take apart<br>
-  <strong>陽</strong> · build anew
-</p>
-
-<p align="center">
-  From formlessness, form.<br>
-  Taiji yields two poles.
+  <em>From formlessness, form.<br>
+  Taiji yields two poles.</em>
 </p>
 
 <p align="center">
