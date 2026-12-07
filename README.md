@@ -5,7 +5,7 @@
 <h1 align="center">i晟</h1>
 
 <p align="center">
-  <sub>isheng-eqi · AI-native engineer</sub>
+  <sub>isheng-eqi</sub>
 </p>
 
 <p align="center">
