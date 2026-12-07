@@ -9,10 +9,6 @@
 </p>
 
 <p align="center">
-  <em>Void. Curve. Breath.</em>
-</p>
-
-<p align="center">
   <strong>陰</strong> · take apart<br>
   <strong>陽</strong> · build anew
 </p>
